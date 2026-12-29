@@ -1,0 +1,12 @@
+name = "Plant Trial"
+version = "0.1.0"
+description = "One experimental placement on the two-stick test road only."
+loader = "4.0"
+enabled = true
+needs = ["plant_trial.dll"]
+events = ["tick"]
+game = ["8bc760ee0dcf"]
+[[setting]]
+name = "plant"
+default = "Ctrl+Alt+P"
+help = "Plant once between red 20 and 21 on the disposable site"

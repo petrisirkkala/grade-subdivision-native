@@ -1,0 +1,14 @@
+build/
+*.obj
+*.dll
+*.exe
+*.lib
+*.exp
+*.pdb
+*.log
+*.bin
+.vs/
+.idea/
+
+survey_ui/backup*/
+survey_ui/*.py

@@ -1,0 +1,13 @@
+name = "Grade Survey"
+version = "0.6.0"
+description = "Experimental Road planting and removal and Pad preview in single player."
+loader = "4.0"
+enabled = true
+needs = ["grade_survey.dll"]
+events = ["tick", "frame"]
+game = ["8bc760ee0dcf"]
+
+[[setting]]
+name = "preview"
+default = "Ctrl+Alt+J"
+help = "Show or hide the subdivision preview. Plant midpoint changes the selected road."

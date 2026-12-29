@@ -1,0 +1,13 @@
+name = "Grade Subdivision"
+version = "0.1.0-dev"
+description = "Development probe for adding intermediate grade sticks; read-only."
+loader = "4.0"
+enabled = true
+needs = ["grade_subdivision.dll"]
+events = ["tick"]
+game = ["8bc760ee0dcf"]
+
+[[setting]]
+name = "probe site"
+default = "Ctrl+Alt+G"
+help = "Log the current site and player position (read-only development probe)."
